@@ -108,9 +108,7 @@ const server = http.createServer((req, res) => {
 });
 
 server.on('upgrade', (req, socket, head) => {
-  const url = new URL(req.url, 'http://' + (req.headers.host || 'localhost'));
-  if (url.pathname === '/ws') { handleUpgrade(req, socket); }
-  else { socket.write('HTTP/1.1 404 Not Found\r\n\r\n'); socket.destroy(); }
+  handleUpgrade(req, socket);
 });
 
 const heartbeatTimer = setInterval(() => {
