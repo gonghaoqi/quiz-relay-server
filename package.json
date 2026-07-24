@@ -1,0 +1,12 @@
+{
+  "name": "quiz-relay-server",
+  "version": "1.0.0",
+  "description": "公考直播答题 - 抖音评论中转服务器",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
